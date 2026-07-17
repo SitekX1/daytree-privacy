@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenlöschung – Daytree</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f5f7; color: #1d1d1f; padding: 40px 20px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 32px; }
+    .card { background: #fff; border-radius: 16px; padding: 28px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    h2 { font-size: 17px; font-weight: 700; margin-bottom: 14px; color: #1d1d1f; }
+    p { font-size: 15px; line-height: 1.6; color: #444; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { font-size: 15px; line-height: 1.7; color: #444; }
+    strong { color: #1d1d1f; }
+    a { color: #4B8BFF; }
+    .highlight { background: #eef4ff; border-left: 3px solid #4B8BFF; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 14px 0; font-size: 15px; color: #1d1d1f; }
+    .step { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+    .step-num { background: #4B8BFF; color: #fff; font-size: 13px; font-weight: 700; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .step-text { font-size: 15px; line-height: 1.6; color: #444; }
+    .email-btn { display: inline-block; background: #4B8BFF; color: #fff; font-size: 15px; font-weight: 600; padding: 12px 24px; border-radius: 10px; text-decoration: none; margin-top: 6px; }
+    .email-btn:hover { background: #3a75e0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Datenlöschung anfordern</h1>
+    <p class="meta">Daytree &nbsp;|&nbsp; Verantwortlicher: Alexander Sitek, as@sitekx.de</p>
+
+    <div class="card">
+      <h2>📱 In der App löschen (empfohlen)</h2>
+      <p>Du kannst dein Konto und alle zugehörigen Daten jederzeit direkt in der App löschen:</p>
+      <div class="highlight">
+        <strong>Einstellungen → Konto löschen</strong> — dies entfernt sofort und unwiderruflich dein Nutzerkonto sowie alle Kalendertermine, Einkaufslisten und Notizen, die dir gehören.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📲 Lokale App-Daten</h2>
+      <p>Einstellungen und Widget-Daten werden lokal auf deinem Gerät gespeichert. Diese entfernst du durch Deinstallation der App.</p>
+    </div>
+
+    <div class="card">
+      <h2>☁️ Serverseitig gespeicherte Daten</h2>
+      <p>Folgende Daten werden auf unseren Servern (Google Firebase) gespeichert und können auf Anfrage gelöscht werden:</p>
+      <ul style="margin: 10px 0 14px;">
+        <li>Nutzerkonto (E-Mail-Adresse, Anmeldedaten)</li>
+        <li>Kalendertermine, Einkaufslisten, Notizen</li>
+        <li>Push-Benachrichtigungs-Token</li>
+        <li>Kaufhistorie (RevenueCat)</li>
+      </ul>
+      <p style="font-size: 14px; color: #888;">Aufbewahrung nach Löschantrag: bis zu 30 Tage.</p>
+    </div>
+
+    <div class="card">
+      <h2>🗑️ Löschung per E-Mail anfordern</h2>
+      <p>Falls du keinen Zugriff mehr auf die App hast, kannst du die Löschung auch per E-Mail beantragen:</p>
+
+      <div style="margin: 16px 0;">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-text">Sende eine E-Mail an <strong>as@sitekx.de</strong> mit dem Betreff:<br><strong>"Daytree – Datenlöschung"</strong></div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-text">Gib die E-Mail-Adresse an, mit der du dich in Daytree angemeldet hast.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-text">Wir bestätigen die Löschung innerhalb von <strong>30 Tagen</strong> per E-Mail.</div>
+        </div>
+      </div>
+
+      <a class="email-btn" href="mailto:as@sitekx.de?subject=Daytree%20%E2%80%93%20Datenl%C3%B6schung">E-Mail senden</a>
+    </div>
+
+    <p style="font-size: 13px; color: #aaa; text-align: center; margin-top: 8px;">
+      Daytree &nbsp;·&nbsp; Alexander Sitek &nbsp;·&nbsp; <a href="datenschutz.html">Datenschutzerklärung</a>
+    </p>
+  </div>
+</body>
+</html>
